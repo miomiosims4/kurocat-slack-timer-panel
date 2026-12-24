@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "slack-timer-panel",
+  "code": "KCS-SLACK-TIMER",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "minClientVersion": "5.2.7",
+  "author": "月蚀水",
+  "authorUrl": "https://github.com/miomiosims4",
+  "license": "MIT",
+  "official": false,
+  "featured": false,
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "offlineOnly": true,
+  "permissions": [
+    "activity.daily_stats",
+    "pet.meta",
+    "storage.local",
+    "image.export"
+  ],
+  "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/slack-timer-panel",
+  "window": {
+    "mode": "panel",
+    "width": 420,
+    "height": 720,
+    "resizable": true,
+    "minWidth": 320,
+    "minHeight": 560
+  },
+  "name": {
+    "zh-CN": "摸鱼倒计时面板",
+    "zh-TW": "摸魚倒數計時面板",
+    "en-US": "Slack Timer Panel",
+    "ja-JP": "サボりタイマーパネル",
+    "ko-KR": "몰래 쉬기 타이머 패널"
+  },
+  "tagline": {
+    "zh-CN": "上班、午休、下班自动切换的大数字倒计时，顺手算清今天挣了多少、摸得多不多",
+    "zh-TW": "上班、午休、下班自動切換的大數字倒數，順手算清今天賺了多少、摸得多不多",
+    "en-US": "Big-number countdown that auto-switches between work, lunch and clock-out, with earnings and slack score",
+    "ja-JP": "勤務・昼休み・退勤を自動で切り替える大きなカウントダウンと、今日の収入・サボり度",
+    "ko-KR": "출근·점심·퇴근을 자동 전환하는 큰 카운트다운과 오늘 번 돈·몰래 쉰 정도"
+  },
+  "description": {
+    "zh-CN": "一款放在桌面上瞄一眼就安心的效率面板：自定义上班、午休起止与下班时间，自动在「等午休 → 午休倒计时 → 等下班」之间切换；填入日薪后按真实工时（午休不计薪）逐秒累计今日已赚、时薪与工作进度；读取系统键鼠汇总数字计算摸鱼指数与评价，还能保存每日战绩、一键导出分享海报，并在猫身边挂进度条与气泡。",
+    "zh-TW": "一款放在桌面上瞄一眼就安心的效率面板：自訂上班、午休起訖與下班時間，自動在「等午休 → 午休倒數 → 等下班」之間切換；填入日薪後依實際工時（午休不計薪）逐秒累計今日已賺、時薪與工作進度；讀取系統鍵鼠彙總數字計算摸魚指數與評價，還能保存每日戰績、一鍵匯出分享海報，並在貓身邊掛進度條與氣泡。",
+    "en-US": "A calm little efficiency panel for your desktop: set your clock-in, lunch and clock-out times and it switches automatically between waiting for lunch, lunch countdown and countdown to clock-out. Enter a daily salary to watch today's earnings, hourly rate and work progress tick up in real time (lunch is unpaid). It reads only aggregated key and click totals to score your slacking, saves daily records, exports a shareable poster and keeps a progress bar plus bubble next to your cat.",
+    "ja-JP": "デスクトップに置いてチラ見するだけで安心できる効率パネル。勤務開始・昼休み・退勤時刻を自由に設定すると、「昼休みまで → 昼休み残り → 退勤まで」を自動で切り替えます。日給を入れると実働時間（昼休みは無給）で今日の収入・時給・進捗を毎秒更新。キーとクリックの合計値だけを読んでサボり度を算出し、毎日の戦績保存・共有ポスター出力・猫の隣の進捗バーと吹き出しにも対応します。",
+    "ko-KR": "책상에 두고 힐끗 보기만 해도 마음이 놓이는 효율 패널. 출근·점심·퇴근 시간을 직접 설정하면 '점심까지 → 점심 남은 시간 → 퇴근까지'를 자동으로 전환합니다. 일급을 입력하면 실제 근무 시간(점심 제외) 기준으로 오늘 번 돈·시급·진행률을 매초 계산하고, 키·클릭 합계만 읽어 몰래 쉰 지수를 산출합니다. 하루 기록 저장, 공유 포스터 내보내기, 고양이 옆 진행 바와 말풍선까지 지원합니다."
+  },
+  "privacyNote": {
+    "zh-CN": "100% 纯本地离线：只读取系统聚合后的键鼠总次数与猫咪资料，不记录任何按键内容；日薪与战绩仅写入技能隔离存储，零网络请求、无外链资源。",
+    "zh-TW": "100% 純本地離線：只讀取系統彙總後的鍵鼠總次數與貓咪資料，不記錄任何按鍵內容；日薪與戰績僅寫入技能隔離儲存，零網路請求、無外鏈資源。",
+    "en-US": "100% local and offline: reads only aggregated key/click totals and cat metadata, never key contents. Salary and records stay in the skill's isolated storage with zero network calls.",
+    "ja-JP": "100% ローカル・オフライン。集計済みのキー／クリック合計と猫の情報だけを読み、入力内容は一切記録しません。日給と戦績は技能専用ストレージのみに保存し、通信や外部リンクはゼロです。",
+    "ko-KR": "100% 로컬 오프라인: 집계된 키·클릭 합계와 고양이 정보만 읽으며 입력 내용은 저장하지 않습니다. 일급과 기록은 스킬 전용 저장소에만 보관하고 네트워크 요청·외부 링크가 없습니다."
+  }
+}
