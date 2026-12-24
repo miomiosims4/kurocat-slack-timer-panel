@@ -102,6 +102,7 @@ npm run dev -- slack-timer-panel
 KuroCat.exe --dev-skill <repo>/skills/slack-timer-panel
 
 # 安全扫描 + 打包校验（两条命令均需 0 报错）
+node scripts/build-skills.mjs --check
 npm run build
 ```
 
